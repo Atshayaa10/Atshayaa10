@@ -1,7 +1,7 @@
 <!-- Animated Motion-Graphics Terminal Hero Card (commit assets/hero-terminal.svg in this repo) -->
 <div align="center">
   <a href="https://atshayaa-portfolio.onrender.com">
-    <img width="100%" src="./assets/hero-terminal.svg" alt="Atshayaa B — Animated Terminal Profile" />
+    <img width="100%" src="./assets/hero-terminal.svg?v=2" alt="Atshayaa B — Animated Terminal Profile" />
   </a>
 </div>
 
