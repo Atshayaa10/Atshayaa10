@@ -7,7 +7,7 @@
       </a>
     </td>
     <td width="30%" valign="middle" align="center">
-      <img src="./assets/cyber-coder-pixel.gif" width="250" alt="Pixel Art Cyberpunk Developer" />
+      <img src="./assets/pixel-girl-final.gif" width="260" alt="Pixel Art Girl Coding" />
     </td>
   </tr>
 </table>
