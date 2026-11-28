@@ -1,7 +1,7 @@
-<!-- Animated Motion-Graphics Terminal Hero Card (commit assets/hero-terminal.svg in this repo) -->
+<!-- Animated Motion-Graphics Terminal Hero Card (Electric Violet & Cyan Theme) -->
 <div align="center">
   <a href="https://atshayaa-portfolio.onrender.com">
-    <img width="100%" src="./assets/hero-terminal-v2.svg" alt="Atshayaa B — Animated Terminal Profile" />
+    <img width="100%" src="./assets/hero-terminal-v3.svg" alt="Atshayaa B — Animated Terminal Profile" />
   </a>
 </div>
 
@@ -10,15 +10,15 @@
 <!-- Quick Action Links & Live Counter -->
 <div align="center">
   <a href="https://atshayaa-portfolio.onrender.com" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-atshayaa--portfolio-10B981?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
+    <img src="https://img.shields.io/badge/Portfolio-atshayaa--portfolio-A855F7?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
   </a>
   <a href="https://www.linkedin.com/in/atshayaa-b-06529128a/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="https://github.com/Atshayaa10?tab=repositories" target="_blank">
-    <img src="https://img.shields.io/badge/Repositories-26%2B-38BDF8?style=for-the-badge&logo=github&logoColor=0f172a" alt="Repositories" />
+    <img src="https://img.shields.io/badge/Repositories-26%2B-EC4899?style=for-the-badge&logo=github&logoColor=white" alt="Repositories" />
   </a>
-  <img src="https://komarev.com/ghpvc/?username=Atshayaa10&label=Profile%20Views&color=10b981&style=for-the-badge" alt="Profile Views" />
+  <img src="https://komarev.com/ghpvc/?username=Atshayaa10&label=Profile%20Views&color=38bdf8&style=for-the-badge" alt="Profile Views" />
 </div>
 
 <br/>
@@ -40,7 +40,7 @@
       <h4>🛠️ <a href="https://github.com/Atshayaa10/CI-CD-SELF-HEALING-AGENT">Opalite — CI/CD Self-Healing Agent</a></h4>
       <p>Autonomous DevOps agent that detects broken CI/CD pipelines, diagnoses root causes, generates AI code patches, verifies fixes in an isolated sandbox, and gates merges on real CI.</p>
       <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-      <img src="https://img.shields.io/badge/AI_Agents-10B981?style=flat-square"/>
+      <img src="https://img.shields.io/badge/AI_Agents-A855F7?style=flat-square"/>
       <img src="https://img.shields.io/badge/CI%2FCD-2088FF?style=flat-square&logo=githubactions&logoColor=white"/>
     </td>
   </tr>
@@ -49,14 +49,14 @@
       <h4>🛡️ <a href="https://github.com/Atshayaa10/SafeNest-A-Multimodal-Safety-Detection-System">SafeNest — Multimodal Safety Detection</a></h4>
       <p>Accessible safety detection platform supporting neurodivergent children and children with special needs using multimodal AI perception and real-time alerting.</p>
       <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-      <img src="https://img.shields.io/badge/Multimodal_AI-10B981?style=flat-square"/>
-      <img src="https://img.shields.io/badge/Computer_Vision-FF6F00?style=flat-square"/>
+      <img src="https://img.shields.io/badge/Multimodal_AI-EC4899?style=flat-square"/>
+      <img src="https://img.shields.io/badge/Computer_Vision-38BDF8?style=flat-square"/>
     </td>
     <td width="50%" valign="top">
       <h4>⚖️ <a href="https://github.com/Atshayaa10/fairlens">FairLens — AI Bias Detection &amp; Mitigation</a></h4>
       <p>Google Developers Hackathon project auditing machine learning pipelines for demographic bias and applying algorithmic fairness mitigation strategies.</p>
       <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-      <img src="https://img.shields.io/badge/Responsible_AI-38BDF8?style=flat-square"/>
+      <img src="https://img.shields.io/badge/Responsible_AI-A855F7?style=flat-square"/>
       <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white"/>
     </td>
   </tr>
@@ -66,13 +66,13 @@
       <p>Machine learning network security monitor that learns behavioral traffic patterns to detect malicious intrusions and anomalies in real time.</p>
       <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
       <img src="https://img.shields.io/badge/Cybersecurity-EF4444?style=flat-square"/>
-      <img src="https://img.shields.io/badge/ML-10B981?style=flat-square"/>
+      <img src="https://img.shields.io/badge/ML-38BDF8?style=flat-square"/>
     </td>
     <td width="50%" valign="top">
       <h4>💼 <a href="https://github.com/Atshayaa10/finance-rag-chatbot">Financial RAG Chatbot</a> &amp; <a href="https://github.com/Atshayaa10/RecruitFlow_AI">RecruitFlow AI</a></h4>
       <p>Document-grounded Financial RAG chatbot over uploaded invoices, alongside a multi-agent recruitment automation platform for candidate screening &amp; shortlisting.</p>
       <img src="https://img.shields.io/badge/RAG-06B6D4?style=flat-square"/>
-      <img src="https://img.shields.io/badge/Multi--Agent-6366F1?style=flat-square"/>
+      <img src="https://img.shields.io/badge/Multi--Agent-A855F7?style=flat-square"/>
       <img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white"/>
     </td>
   </tr>
@@ -87,9 +87,9 @@
     <td width="50%" valign="top">
       <h4>🎤 <a href="https://github.com/Atshayaa10/elderly_voice_assistant">Elderly Voice Assistant</a> &amp; <a href="https://github.com/Atshayaa10/smart_invoice_project">Smart Invoice OCR</a></h4>
       <p>Accessible NLP voice assistant with emergency phrase detection, plus an intelligent OCR + spaCy NER invoice extraction pipeline with a Flask web UI.</p>
-      <img src="https://img.shields.io/badge/NLP-0A74DA?style=flat-square"/>
+      <img src="https://img.shields.io/badge/NLP-EC4899?style=flat-square"/>
       <img src="https://img.shields.io/badge/spaCy-09A3D5?style=flat-square&logo=spacy&logoColor=white"/>
-      <img src="https://img.shields.io/badge/OCR-10B981?style=flat-square"/>
+      <img src="https://img.shields.io/badge/OCR-A855F7?style=flat-square"/>
     </td>
   </tr>
 </table>
@@ -99,19 +99,19 @@
 ### 📊 GitHub Analytics
 
 <div align="center">
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=Atshayaa10&show_icons=true&theme=tokyonight&hide_border=true&bg_color=070b12&title_color=34d399&icon_color=38bdf8&text_color=e2e8f0" alt="Atshayaa's GitHub Stats" />
-  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Atshayaa10&layout=compact&theme=tokyonight&hide_border=true&bg_color=070b12&title_color=34d399&text_color=e2e8f0" alt="Top Languages" />
+  <img height="175" src="https://github-readme-stats.vercel.app/api?username=Atshayaa10&show_icons=true&theme=tokyonight&hide_border=true&bg_color=090714&title_color=c084fc&icon_color=38bdf8&text_color=e2e8f0" alt="Atshayaa's GitHub Stats" />
+  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Atshayaa10&layout=compact&theme=tokyonight&hide_border=true&bg_color=090714&title_color=c084fc&text_color=e2e8f0" alt="Top Languages" />
 </div>
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=Atshayaa10&theme=tokyonight&hide_border=true&background=070b12&ring=10b981&fire=38bdf8&currStreakLabel=34d399" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com?user=Atshayaa10&theme=tokyonight&hide_border=true&background=090714&ring=a855f7&fire=ec4899&currStreakLabel=c084fc" alt="GitHub Streak" />
 </div>
 
 <div align="center">
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Atshayaa10&bg_color=070b12&color=34d399&line=38bdf8&point=f8fafc&area=true&hide_border=true" alt="Contribution Activity Graph" />
+  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Atshayaa10&bg_color=090714&color=c084fc&line=38bdf8&point=ec4899&area=true&hide_border=true" alt="Contribution Activity Graph" />
 </div>
 
 <!-- Animated Footer -->
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:070b12,50:0f172a,100:10b981&height=100&section=footer&animation=fadeIn" alt="Footer Wave" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:090714,50:4c1d95,100:0ea5e9&height=100&section=footer&animation=fadeIn" alt="Footer Wave" />
 </div>
