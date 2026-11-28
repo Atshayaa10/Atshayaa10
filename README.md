@@ -1,9 +1,18 @@
-<!-- Animated Motion-Graphics Terminal Hero Card (Arctic Ice Blue & Platinum Theme) -->
-<div align="center">
-  <a href="https://atshayaa-portfolio.onrender.com">
-    <img width="100%" src="./assets/hero-terminal-v4.svg" alt="Atshayaa B — Animated Terminal Profile" />
-  </a>
-</div>
+<!-- Animated Motion-Graphics Terminal Hero Card + Side Goofy GIF (Arctic Ice Blue & Platinum Theme) -->
+<table align="center">
+  <tr>
+    <td width="72%" valign="middle" align="center">
+      <a href="https://atshayaa-portfolio.onrender.com">
+        <img width="100%" src="./assets/hero-terminal-v4.svg" alt="Atshayaa B — Animated Terminal Profile" />
+      </a>
+    </td>
+    <td width="28%" valign="middle" align="center">
+      <img src="./assets/goofy-coder.gif" width="220" alt="Goofy Coding Cat" />
+      <br/><br/>
+      <sub><b>mode:</b> <i>furiously training models &amp; fixing bugs at 2 AM</i> ☕</sub>
+    </td>
+  </tr>
+</table>
 
 <br/>
 
