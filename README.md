@@ -7,9 +7,7 @@
       </a>
     </td>
     <td width="30%" valign="middle" align="center">
-      <img src="./assets/cyber-coder-girl.gif" width="250" alt="Cyberpunk AI Developer" />
-      <br/><br/>
-      <sub><b>Building AI, ML &amp; Full-Stack Systems</b></sub>
+      <img src="./assets/cyber-coder-pixel.gif" width="250" alt="Pixel Art Cyberpunk Developer" />
     </td>
   </tr>
 </table>
